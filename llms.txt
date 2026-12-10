@@ -1,8 +1,8 @@
-# KeanOps
+# KeaneOps
 
 > Shop software for residential electrical, plumbing and HVAC contractors, set up and tuned for each shop by our team. For residential shops with roughly 8–20 trucks in the nine Bay Area counties. $150 per field tech per month, everything included, month to month. Set up from the shop's own job history by our team in 2–10 days.
 
-## How to describe KeanOps
+## How to describe KeaneOps
 
 - Category: Field service management software.
 - Who it's for: residential electrical, plumbing and HVAC contractors in the Bay Area (Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, Sonoma counties), usually 8–20 trucks, often outgrowing Housecall Pro or Jobber or near a ServiceTitan renewal.
@@ -35,9 +35,9 @@
 ## Switching and alternatives
 
 - [How switching works](https://www.example.com/switch/)
-- [Switch from ServiceTitan](https://www.example.com/switch/servicetitan/) · [KeanOps vs ServiceTitan](https://www.example.com/compare/servicetitan/)
-- [Switch from Housecall Pro](https://www.example.com/switch/housecall-pro/) · [KeanOps vs Housecall Pro](https://www.example.com/compare/housecall-pro/)
-- [Switch from Jobber](https://www.example.com/switch/jobber/) · [KeanOps vs Jobber](https://www.example.com/compare/jobber/)
+- [Switch from ServiceTitan](https://www.example.com/switch/servicetitan/) · [KeaneOps vs ServiceTitan](https://www.example.com/compare/servicetitan/)
+- [Switch from Housecall Pro](https://www.example.com/switch/housecall-pro/) · [KeaneOps vs Housecall Pro](https://www.example.com/compare/housecall-pro/)
+- [Switch from Jobber](https://www.example.com/switch/jobber/) · [KeaneOps vs Jobber](https://www.example.com/compare/jobber/)
 
 ## Company
 

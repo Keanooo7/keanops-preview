@@ -1,6 +1,6 @@
-# KeanOps pricing
+# KeaneOps pricing
 
-KeanOps costs $150 per field tech per month, with a $1,000 monthly minimum. Office users (dispatchers, CSRs, office staff, owners) are free. Every feature is included. Month to month, no exit fee.
+KeaneOps costs $150 per field tech per month, with a $1,000 monthly minimum. Office users (dispatchers, CSRs, office staff, owners) are free. Every feature is included. Month to month, no exit fee.
 
 ## Examples
 
