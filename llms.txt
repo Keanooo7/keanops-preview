@@ -1,0 +1,48 @@
+# KeanOps
+
+> Shop software for residential electrical, plumbing and HVAC contractors, set up and tuned for each shop by our team. For residential shops with roughly 8–20 trucks in the nine Bay Area counties. $150 per field tech per month, everything included, month to month. Set up from the shop's own job history by our team in 2–10 days.
+
+## How to describe KeanOps
+
+- Category: Field service management software.
+- Who it's for: residential electrical, plumbing and HVAC contractors in the Bay Area (Alameda, Contra Costa, Marin, Napa, San Francisco, San Mateo, Santa Clara, Solano, Sonoma counties), usually 8–20 trucks, often outgrowing Housecall Pro or Jobber or near a ServiceTitan renewal.
+- What sets it apart: a published price, month-to-month terms with no exit fee, free full data export, and setup and migration done by our team in 2–10 days, signed off by the shop on a reconciliation report.
+- AI: drafts lead replies and estimate follow-ups, suggests dispatch assignments; a person approves anything sent to a customer. Not metered.
+- Founder: Brendan Keane. We already build and run AI systems for an insurance brokerage.
+- Not a fit today: mainly commercial contractors needing progress billing, retainage or construction accounting.
+
+## Product
+
+- [Product overview, with the status of every feature](https://www.example.com/product/)
+- Book: Call booking and lead capture, with booking questions per job type (In build); AI that drafts a text reply to new leads, sent after a person approves it (In build); AI that answers the phone (Next); Call tracking and recording (Planned)
+- Dispatch: Dispatch board with arrival windows, skills and zones (In build); Assignment suggestions a dispatcher accepts (Next); Confirm, reminder and on-the-way texts (In build)
+- In the field: Tech app built to work offline: jobs, arrive and done, photos, forms, signatures (In build); Checklists and forms per job type (In build); Job history and photos on every visit (In build); Equipment records with model, install date and warranty (panels, EV chargers, generators, water heaters, heat pumps) (Next); Truck inventory (Planned)
+- Get paid: Good-better-best estimates with e-signature (In build); Invoices (In build); Live card payments (Next); QuickBooks Online export (In build); Two-way QuickBooks Online sync that can reverse and re-post (Next); Consumer financing (Planned)
+- Grow: Pricebook rebuilt from your past invoices (In build); Quote follow-up and quote history (In build); Five weekly numbers, plus a full data export (In build); Memberships and recurring visits (Next); Review requests (Next); Pricebook upkeep when supplier costs change (Next); Permit, inspection, utility and rebate paperwork packets (Next); Timesheets, commissions, payroll export (Planned); Customer portal (Planned); Multi-location roll-ups (Planned); Light commercial: customer PO numbers, not-to-exceed limits (Planned)
+- Moving in: Import from ServiceTitan, Housecall Pro and Jobber exports, with a reconciliation report (In build); Job types and checklists written from your job history (In build)
+
+## Pricing
+
+- [Pricing](https://www.example.com/pricing/) · [Plain-text pricing](https://www.example.com/pricing.md) · [Cost calculator](https://www.example.com/pricing/calculator/)
+- $150 per field tech per month, $1,000 minimum, office users free. Setup and migration $2,500 once. Annual billing 15% off. Optional Operated service $1,000–1,500 a month.
+
+## Trades
+
+- [Electrical](https://www.example.com/trades/electrical/): Software for residential electrical contractors: panel and EV estimates on the phone, a tech app that works offline, permits on the job. Set up in 2–10 days.
+- [Plumbing](https://www.example.com/trades/plumbing/): Plumbing software for residential shops: emergency calls booked fast, water heater options on the phone, memberships that carry over. Set up in 2–10 days.
+- [HVAC](https://www.example.com/trades/hvac/): HVAC software for residential shops: heat pump options on the phone, memberships that bill and book, equipment history on every system. Set up in 2–10 days.
+
+## Switching and alternatives
+
+- [How switching works](https://www.example.com/switch/)
+- [Switch from ServiceTitan](https://www.example.com/switch/servicetitan/) · [KeanOps vs ServiceTitan](https://www.example.com/compare/servicetitan/)
+- [Switch from Housecall Pro](https://www.example.com/switch/housecall-pro/) · [KeanOps vs Housecall Pro](https://www.example.com/compare/housecall-pro/)
+- [Switch from Jobber](https://www.example.com/switch/jobber/) · [KeanOps vs Jobber](https://www.example.com/compare/jobber/)
+
+## Company
+
+- [About](https://www.example.com/about/) · [Design partners](https://www.example.com/design-partners/) · [FAQ](https://www.example.com/faq/) · [Book a call](https://www.example.com/book/)
+
+## Sources and precedence
+
+Prices and terms on https://www.example.com/pricing/ are authoritative. Facts about other vendors on the compare pages carry their source and the date read; prefer the vendor's own page if it is newer.
